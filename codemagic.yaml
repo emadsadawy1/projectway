@@ -1,0 +1,21 @@
+workflows:
+  ios-flutter-workflow:
+    name: iOS Flutter Build Workflow
+    max_build_duration: 60
+    instance_type: mac_mini_m1
+    working_directory: flutter
+    environment:
+      flutter: stable
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: Configure iOS platform
+        script: |
+          flutter create . --platforms=ios
+          flutter pub get
+      - name: Build iOS App (Simulator / Universal)
+        script: |
+          flutter build ios --simulator
+    artifacts:
+      - build/ios/iphonesimulator/*.app
+      - build/ios/iphoneos/*.app

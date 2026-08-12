@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق iOS - مسار المشاريع | حجز Mواكيد واستشارات</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Changa:wght@400;500;600;700&family=El+Messiri:wght@600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Gradient Canvas -->
+    <div class="bg-shape bg-shape-1"></div>
+    <div class="bg-shape bg-shape-2"></div>
+
+    <!-- Main Container -->
+    <div class="simulator-wrapper">
+        
+        <!-- Side Info Panel -->
+        <aside class="info-panel">
+            <div class="brand-badge">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <span>iOS App Prototype</span>
+            </div>
+            <h1>تطبيق مسار المشاريع لحجز المواعيد</h1>
+            <p>تطبيق أبل iOS مخصص لعملاء <strong>شركة مسار المشاريع بالرياض</strong> لحجز مواعيد المعاينة الميدانية، واستشارات التصميم الداخلي، التشطيبات الفاخرة (Fit-out)، والتأثيث المكتبي.</p>
+            
+            <div class="tech-stack-tags">
+                <span class="tag"><i class="fa-brands fa-apple"></i> SwiftUI Native</span>
+                <span class="tag"><i class="fa-solid fa-calendar-check"></i> نظام المواعيد</span>
+                <span class="tag"><i class="fa-solid fa-qrcode"></i> تذاكر QR</span>
+                <span class="tag"><i class="fa-brands fa-whatsapp"></i> واتساب مباشر</span>
+            </div>
+
+            <div class="features-list">
+                <div class="feat-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <div>
+                        <strong>حجز معاينة ميدانية بالرياض</strong>
+                        <p>تحديد الحي، المساحة، ونوع العقار واختيار التاريخ والوقت المناسب.</p>
+                    </div>
+                </div>
+                <div class="feat-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <div>
+                        <strong>تأكيد فوري وتذكرة رقمية</strong>
+                        <p>إصدار رمز مرجعي وتذكرة QR لمتابعة الموعد مع الفريق الهندسي.</p>
+                    </div>
+                </div>
+                <div class="feat-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <div>
+                        <strong>تصفح الخدمات والأعمال</strong>
+                        <p>عرض تفاصيل التشييد والتصميم وتوريد الأثاث المكتبي الإداري.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quick-contact-card">
+                <i class="fa-solid fa-headset"></i>
+                <div>
+                    <span>للتواصل المباشر مع الشركة:</span>
+                    <strong>0533975554 | info@projectwayco.com</strong>
+                </div>
+            </div>
+        </aside>
+
+        <!-- iPhone Device Frame Simulator -->
+        <main class="iphone-frame">
+            <!-- Dynamic Island Notch -->
+            <div class="dynamic-island">
+                <div class="camera-lens"></div>
+                <div class="sensor"></div>
+            </div>
+
+            <!-- iOS Screen Viewport -->
+            <div class="ios-screen">
+
+                <!-- iOS Status Bar -->
+                <div class="ios-status-bar">
+                    <span class="time" id="clock-time">09:41</span>
+                    <div class="status-icons">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                    </div>
+                </div>
+
+                <!-- App Header -->
+                <header class="app-header">
+                    <div class="header-brand">
+                        <i class="fa-solid fa-building-user"></i>
+                        <div>
+                            <span class="app-sub">شركة مسار المشاريع</span>
+                            <h2 class="app-title">حجز المواعيد والخدمات</h2>
+                        </div>
+                    </div>
+                    <button class="header-action-btn" onclick="openWhatsAppDirect()">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </button>
+                </header>
+
+                <!-- App Main Body Content Views -->
+                <div class="app-body">
+                    
+                    <!-- TAB 1: HOME VIEW -->
+                    <section id="view-home" class="tab-view active">
+                        <!-- Hero Banner -->
+                        <div class="hero-card">
+                            <div class="hero-badge"><i class="fa-solid fa-sparkles"></i> الرياض - المملكة العربية السعودية</div>
+                            <h2>نُبدع في رسم ملامح الفخامة</h2>
+                            <p>احجز موعد معاينة ميدانية أو استشارة هندسية لمشروعك الآن في خطوات بسيطة.</p>
+                            <div class="hero-btns">
+                                <button class="btn-primary" onclick="switchTab('booking')">
+                                    <i class="fa-solid fa-calendar-plus"></i> احجز موعد الآن
+                                </button>
+                                <button class="btn-glass" onclick="switchTab('services')">
+                                    استكشف الخدمات
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Stats Bar -->
+                        <div class="stats-row">
+                            <div class="stat-item">
+                                <strong>+150</strong>
+                                <span>مشروع منفذ</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>100%</strong>
+                                <span>كود البناء السعودي</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>الرياض</strong>
+                                <span>تغطية شمولية</span>
+                            </div>
+                        </div>
+
+                        <!-- Services Carousel Header -->
+                        <div class="section-heading">
+                            <h3>خدماتنا المتميزة</h3>
+                            <a href="#" onclick="switchTab('services')">عرض الكل</a>
+                        </div>
+
+                        <div class="services-grid-mini" id="home-services-list">
+                            <!-- Injected by JS -->
+                        </div>
+
+                        <!-- Recent Projects Preview -->
+                        <div class="section-heading mt-4">
+                            <h3>أحدث مشاريعنا المنفذة</h3>
+                            <a href="#" onclick="switchTab('portfolio')">المعرض</a>
+                        </div>
+                        <div class="projects-mini-list" id="home-projects-list">
+                            <!-- Injected by JS -->
+                        </div>
+                    </section>
+
+                    <!-- TAB 2: SERVICES VIEW -->
+                    <section id="view-services" class="tab-view">
+                        <div class="view-header">
+                            <h3>دليل خدمات مسار المشاريع</h3>
+                            <p>اختر الخدمة المطلوبة لحجز موعد استشارة أو معاينة موقع</p>
+                        </div>
+                        <div class="services-full-list" id="full-services-container">
+                            <!-- Injected by JS -->
+                        </div>
+                    </section>
+
+                    <!-- TAB 3: BOOKING FORM VIEW -->
+                    <section id="view-booking" class="tab-view">
+                        <div class="view-header">
+                            <h3>حجز موعد استشارة / معاينة</h3>
+                            <p>قم بتعبئة بيانات الموعد ليصلك تأكيد المعاينة</p>
+                        </div>
+
+                        <form id="booking-form" onsubmit="handleBookingSubmit(event)">
+                            <div class="form-group">
+                                <label><i class="fa-solid fa-list-check"></i> الخدمة المطلوبة</label>
+                                <select id="book-service-select" class="form-control" required>
+                                    <!-- Injected options -->
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label><i class="fa-solid fa-user"></i> الاسم الكامل</label>
+                                <input type="text" id="book-name" class="form-control" placeholder="أدخل اسمك الكريم" required>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group col">
+                                    <label><i class="fa-solid fa-phone"></i> رقم الجوال</label>
+                                    <input type="tel" id="book-phone" class="form-control" placeholder="05xxxxxxxx" required>
+                                </div>
+                                <div class="form-group col">
+                                    <label><i class="fa-solid fa-city"></i> الحي بالرياض</label>
+                                    <input type="text" id="book-district" class="form-control" placeholder="مثال: حي الملقا" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group col">
+                                    <label><i class="fa-solid fa-building"></i> نوع العقار</label>
+                                    <select id="book-property-type" class="form-control">
+                                        <option value="سكني (فيلا / شقة)">سكني (فيلا / شقة)</option>
+                                        <option value="مكتب إداري">مكتب إداري</option>
+                                        <option value="محل تجاري / مطعم">محل تجاري / مطعم</option>
+                                        <option value="مرفق عام / مشروع كامل">مرفق عام / مشروع كامل</option>
+                                    </select>
+                                </div>
+                                <div class="form-group col">
+                                    <label><i class="fa-solid fa-ruler-combined"></i> المساحة م²</label>
+                                    <input type="text" id="book-area" class="form-control" placeholder="مثال: 350 م²">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group col">
+                                    <label><i class="fa-solid fa-calendar"></i> تاريخ الموعد</label>
+                                    <input type="date" id="book-date" class="form-control" required>
+                                </div>
+                                <div class="form-group col">
+                                    <label><i class="fa-solid fa-clock"></i> وقت الموعد</label>
+                                    <select id="book-timeslot" class="form-control">
+                                        <option value="09:00 صباحاً - 11:00 صباحاً">09:00 ص - 11:00 ص</option>
+                                        <option value="11:00 صباحاً - 01:00 ظهراً">11:00 ص - 01:00 ظ</option>
+                                        <option value="04:00 عصراً - 06:00 مساءً">04:00 ع - 06:00 م</option>
+                                        <option value="06:00 مساءً - 08:00 مساءً">06:00 م - 08:00 م</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label><i class="fa-solid fa-note-sticky"></i> ملاحظات / متطلبات خاصة</label>
+                                <textarea id="book-notes" class="form-control" rows="2" placeholder="اكتب أي ملاحظات ترغب بإطلاع فريقنا الميداني عليها..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-submit-booking">
+                                <i class="fa-solid fa-check-circle"></i> تأكيد حجز الموعد واستلام التذكرة
+                            </button>
+                        </form>
+                    </section>
+
+                    <!-- TAB 4: MY BOOKINGS VIEW -->
+                    <section id="view-my-bookings" class="tab-view">
+                        <div class="view-header">
+                            <h3>حجوزاتي ومواعيدي</h3>
+                            <p>تتبع مواعيدك النشطة والسابقة مع فريق مسار المشاريع</p>
+                        </div>
+
+                        <div id="my-bookings-list" class="bookings-list">
+                            <!-- Injected by JS -->
+                        </div>
+                    </section>
+
+                    <!-- TAB 5: PORTFOLIO VIEW -->
+                    <section id="view-portfolio" class="tab-view">
+                        <div class="view-header">
+                            <h3>معرض المشاريع المنفذة</h3>
+                            <p>أبرز أعمالنا في قطاع التصميم الداخلي، المقاولات، والتأثيث</p>
+                        </div>
+                        <div class="portfolio-grid" id="full-portfolio-container">
+                            <!-- Injected by JS -->
+                        </div>
+                    </section>
+
+                    <!-- TAB 6: CONTACT VIEW -->
+                    <section id="view-contact" class="tab-view">
+                        <div class="contact-card">
+                            <div class="contact-header">
+                                <i class="fa-solid fa-building-flag"></i>
+                                <h4>شركة مسار المشاريع بالرياض</h4>
+                                <p>وجهتكم للتصميم الداخلي والتشطيبات الفاخرة وتوريد الأثاث المكتبي والتجاري.</p>
+                            </div>
+                            <div class="contact-links">
+                                <a href="tel:0533975554" class="contact-btn phone">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <span>اتصل مباشرة: 0533975554</span>
+                                </a>
+                                <a href="https://wa.me/966533975554" target="_blank" class="contact-btn whatsapp">
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <span>محادثة واتساب سريعة</span>
+                                </a>
+                                <a href="mailto:info@projectwayco.com" class="contact-btn email">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <span>info@projectwayco.com</span>
+                                </a>
+                                <a href="https://maps.app.goo.gl/uiA1dgB39g61mruG9" target="_blank" class="contact-btn map">
+                                    <i class="fa-solid fa-map-location-dot"></i>
+                                    <span>طريق عمر بن عبد العزيز الفرعي، حي الزهراء، الرياض</span>
+                                </a>
+                            </div>
+                        </div>
+                    </section>
+
+                </div>
+
+                <!-- iOS Bottom Navigation Tab Bar -->
+                <nav class="ios-tab-bar">
+                    <button class="tab-item active" onclick="switchTab('home')" id="tab-btn-home">
+                        <i class="fa-solid fa-house"></i>
+                        <span>الرئيسية</span>
+                    </button>
+                    <button class="tab-item" onclick="switchTab('services')" id="tab-btn-services">
+                        <i class="fa-solid fa-cubes"></i>
+                        <span>خدماتنا</span>
+                    </button>
+
+                    <!-- Floating Action Booking Button -->
+                    <button class="tab-item fab-tab" onclick="switchTab('booking')" id="tab-btn-booking">
+                        <div class="fab-circle"><i class="fa-solid fa-plus"></i></div>
+                        <span>حجز موعد</span>
+                    </button>
+
+                    <button class="tab-item" onclick="switchTab('my-bookings')" id="tab-btn-my-bookings">
+                        <i class="fa-solid fa-calendar-days"></i>
+                        <span>حجوزاتي</span>
+                        <span class="badge" id="bookings-count-badge">0</span>
+                    </button>
+                    <button class="tab-item" onclick="switchTab('contact')" id="tab-btn-contact">
+                        <i class="fa-solid fa-address-book"></i>
+                        <span>تواصل</span>
+                    </button>
+                </nav>
+
+                <!-- iOS Home Bar Indicator -->
+                <div class="ios-home-bar"></div>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- TICKET MODAL -->
+    <div class="modal-overlay" id="ticket-modal">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closeTicketModal()">&times;</button>
+            <div class="ticket-header">
+                <i class="fa-solid fa-circle-check"></i>
+                <h3>تم تأكيد حجز الموعد بنجاح!</h3>
+                <p>رقم المرجعية الخاص بك:</p>
+                <div class="ref-badge" id="modal-ref-number">PW-00000</div>
+            </div>
+            
+            <div class="ticket-body" id="modal-ticket-body">
+                <!-- Injected ticket details -->
+            </div>
+
+            <div class="ticket-qr">
+                <svg id="qr-code-svg" width="120" height="120" viewBox="0 0 100 100">
+                    <rect width="100" height="100" fill="#ffffff"/>
+                    <!-- QR Code styling -->
+                    <path d="M10 10 h30 v30 h-30 z M15 15 h20 v20 h-20 z M22 22 h6 v6 h-6 z" fill="#1C2539"/>
+                    <path d="M60 10 h30 v30 h-30 z M65 15 h20 v20 h-20 z M72 22 h6 v6 h-6 z" fill="#1C2539"/>
+                    <path d="M10 60 h30 v30 h-30 z M15 65 h20 v20 h-20 z M22 72 h6 v6 h-6 z" fill="#1C2539"/>
+                    <rect x="50" y="50" width="10" height="10" fill="#0B4DF5"/>
+                    <rect x="70" y="50" width="15" height="10" fill="#1C2539"/>
+                    <rect x="50" y="70" width="10" height="15" fill="#1C2539"/>
+                    <rect x="70" y="70" width="15" height="15" fill="#0B4DF5"/>
+                </svg>
+                <span>امسح الرمز للتأكيد في الموقع</span>
+            </div>
+
+            <div class="modal-actions">
+                <button class="btn-whatsapp-share" onclick="shareTicketToWhatsApp()">
+                    <i class="fa-brands fa-whatsapp"></i> إرسال التفاصيل عبر الواتساب
+                </button>
+                <button class="btn-secondary" onclick="closeTicketModal()">إغلاق</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="app.js"></script>
+</body>
+</html>
